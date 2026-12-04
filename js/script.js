@@ -47,7 +47,28 @@ const projects = [
     title: '카페 키오스크', type: '앱',
     summary: '메뉴를 눌러 주문을 담고 총 수량과 결제금액을 확인합니다.',
     learn: '장바구니 배열, 합계 계산, localStorage 저장',
-    url: 'https://minsuyu029-source.github.io/cafe-kiosk/' }
+    url: 'https://minsuyu029-source.github.io/cafe-kiosk/' },
+
+  { date: '2026.11', tech: 'HTML, CSS, JavaScript',
+    title: '나만의 명함 만들기', type: '앱',
+    summary: '명함 디자인을 만들어 보는 프로젝트입니다.',
+    learn: 'CSS 디자인, 사용자 입력 처리',
+    url: 'https://minsuyu029-source.github.io/NameCard/' },
+  { date: '2026.11', tech: 'HTML, CSS, JavaScript',
+    title: '오늘의 행운 뽑기', type: '앱',
+    summary: '오늘의 운세를 뽑아 보여주는 간단한 앱입니다.',
+    learn: '장바구니 배열, 합계 계산, localStorage 저장',
+    url: 'https://minsuyu029-source.github.io/Lucky-draw/' },
+  { date: '2026.11', tech: 'HTML, CSS, JavaScript',
+    title: '스터디 모집 사이트', type: '앱',
+    summary: '스터디를 모집하는 웹사이트입니다.',
+    learn: '폼 처리, 데이터 저장',
+    url: 'https://minsuyu029-source.github.io/2026-study/' },
+  { date: '2026.11', tech: 'HTML, CSS, JavaScript',
+    title: '행맨', type: '앱',
+    summary: '행맨 - 단어 맞추기 게임입니다.',
+    learn: '장바구니 배열, 합계 계산, localStorage 저장',
+    url: 'https://minsuyu029-source.github.io/Hangmen/' }
 ];
 
 /* ===== 영역 3. 카드 하나 만들기 =====
